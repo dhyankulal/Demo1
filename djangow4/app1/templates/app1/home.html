@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Select Data Source</h2>
+
+<form method="post" action="/report/">
+    {% csrf_token %}
+    <select name="source">
+        <option value="csv">CSV</option>
+        <option value="excel">EXCEL</option>
+        <option value="api">API</option>
+    </select>
+    <button type="submit">Generate Report</button>
+</form>
+
+</body>
+</html>
